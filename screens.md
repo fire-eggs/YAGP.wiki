@@ -1,6 +1,6 @@
 ## Some screen caps as of March 26, 2017
 
-(Updated to use a real, but anonymized, trees...)
+(Updated to use real, but anonymized, trees...)
 
 **The 4-generation pedigree:**
 
