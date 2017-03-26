@@ -1,6 +1,6 @@
-## Some screen caps as of March 24, 2017
+## Some screen caps as of March 26, 2017
 
-Note: better trees, or the timeline image, pending on created anonymized GED files ...
+(Updated to use a real, but anonymized, trees...)
 
 **The 4-generation pedigree:**
 
@@ -23,7 +23,9 @@ Based on: [Codeproject: word cloud](https://www.codeproject.com/Articles/224231/
 **Timelines:**  
 Based on: [TimeBeam](https://github.com/oliversalzburg/TimeBeam)
 
-[Image pending]
+One of the more interesting / functional views from an anonymized GEDCOM:
+
+![](https://github.com/fire-eggs/YAGP/blob/master/Files/timeline_demo.PNG)
 
 **Descendants Diagram:**  
 Based on: [Rachel Lim blog entry](https://rachel53461.files.wordpress.com/)
