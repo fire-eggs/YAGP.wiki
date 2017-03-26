@@ -11,25 +11,31 @@ YAGP - Roadmap
 * Add a 'callback' API (consuming app is invoked for each record parsed). May require single-threaded.
 * Expanded validation
 * HEAD, SUBM, SUBN records
-* Memory, performance analysis
+* Common non-standard sub-tags (if possible)
+* Memory, performance optimization
 
 **Stage 3**
 * GEDCOM validator program
-* Storage to database
+* Paging to database
 * Data mining
 * Reporting, charts, etc.
 
 **Stage 4?**
+* Localization
 * Writing GEDCOM
 
 **Ongoing**
-* Heavily unit-tested
+* Heavily unit-tested, including mutation and fuzz testing
 * Periodically validate building and running under Mono on Linux
 * Exercise with "real world" GED files
 * Examine GEDCOM tag statistics for further directions
+* Project documentation
 
 **Other**
+* Library interface / documentation
 * Improved date parsing
+* Intelligent birth/death date estimation
 * Rework FTA (Family Tree Analyzer) using YAGP as the GEDCOM parser
 * Rework Family.Lines using YAGP
 * GEDFANX : build an enhanced GEDFAN generator with "typical" events, NOTE records, partial GEDFAN numbers (e.g. 15.5)
+(for information on GEDFAN, see [Tamura Jones GEDFAN](http://www.tamurajones.net/GedFan0.4.0.0.xhtml) )
