@@ -30,5 +30,11 @@ One of the more interesting / functional views from an anonymized GEDCOM:
 **Descendants Diagram:**  
 Based on: [Rachel Lim blog entry](https://rachel53461.files.wordpress.com/)
 
+(Updated 20170421 to show marriage/alternate-parents in progress.)
+
 ![](https://github.com/fire-eggs/YAGP/blob/master/Files/descendants_tree.PNG)
+
+The 'M' indicates an alternate marriage; an 'A' for alternate parents (e.g.
+adoption); 'P' for the root's parents. Clicking on the indicators (will) 
+navigate to a different marriage/family/root.
 
