@@ -1,6 +1,17 @@
-## Some screen caps as of March 26, 2017
+## Update - July 27, 2017
 
-(Updated to use real, but anonymized, trees...)
+Not much 'visible' progress lately: focused on correctness and usability of the library. The latest project: the 'Family Group Sheet':
+
+![](https://github.com/fire-eggs/YAGP/blob/master/Files/Family_Group_Sheet_v1.png)
+
+Still a work-in-progress. Hoping to add themes, appearance settings, show additional events, etc. It does print/preview nicely:
+
+![](https://github.com/fire-eggs/YAGP/blob/master/Files/Family_Group_Sheet_v1_pp.png)
+
+
+***
+
+(March 26, 2017 - Updated to use real, but anonymized, trees...)
 
 **The 4-generation pedigree:**
 
