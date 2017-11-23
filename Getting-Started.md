@@ -9,7 +9,7 @@ YAGP attempts to be:
 Hello, GEDCOM
 -------------
 
-To quickly get you started, this code shows a simple example using the GedWrap library to read a GEDCOM file: 
+To quickly get you started, this code shows a simple example using the `GEDWrap` library to read a GEDCOM file: 
 
     using GEDWrap;
     ...
@@ -28,8 +28,8 @@ Forest, Trees, or Twigs
 SharpGedParser provides two libraries to access the data from a GEDCOM file.
 
  1. `SharpGedParser / FileRead` : basic reading of the records from the GEDCOM file. Families, marriages, and children are not connected or validated.
- 2. `GedWrap / Forest`: wraps the basic GEDCOM records, validating and connecting family records to spouses and children. `GedWrap` also identifies 'trees' within the file, calculates estimated/range dates, and provides Pedigree fuctions.
+ 2. `GEDWrap / Forest`: wraps the basic GEDCOM records, validating and connecting family records to spouses and children. `GEDWrap` also identifies 'trees' within the file, calculates estimated/range dates, and provides Pedigree fuctions.
 
-Use `FileRead` if you want to view simple information like record counts, or basic details about relatives such as name, and the entered birth or death date.
+Use `SharpGedParser` if you want to view simple information like record counts, or basic details about relatives such as name, and the entered birth or death date.
 
-When accessing information such as marriage details, parental or child relationships, 'orphans', and standardized dates, the `GedWrap` library provides many capabilities.
+When accessing information such as marriage details, parental or child relationships, 'orphans', and standardized dates, the `GEDWrap` library provides many capabilities.
