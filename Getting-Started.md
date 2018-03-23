@@ -28,8 +28,8 @@ Forest, Trees, or Twigs
 SharpGedParser provides two libraries to access the data from a GEDCOM file.
 
  1. `SharpGedParser / FileRead` : basic reading of the records from the GEDCOM file. Families, marriages, and children are not connected or validated.
- 2. `GEDWrap / Forest`: wraps the basic GEDCOM records, validating and connecting family records to spouses and children. `GEDWrap` also identifies 'trees' within the file, calculates estimated/range dates, and provides Pedigree fuctions.
+ 2. `GEDWrap / Forest`: wraps the basic GEDCOM records. Also verifies and connects family records to spouses and children. Also identifies 'trees' within the file, provides Pedigree data, and determines estimated or range dates.
 
-Use `SharpGedParser` if you want to view simple information like record counts, or basic details about relatives such as name, and the entered birth or death date.
+Use `SharpGedParser` to view simple information like record counts, or basic details about people such as their name or birth date. 
 
-When accessing information such as marriage details, parental or child relationships, 'orphans', and standardized dates, the `GEDWrap` library provides many capabilities.
+To access marriage data, find 'orphans', or view standardized dates, the `GEDWrap` library is the best route. Pedigrees and adoptions are best found using `GEDWrap`.
