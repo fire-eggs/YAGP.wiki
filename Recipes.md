@@ -9,3 +9,5 @@
 
 [Prep](https://github.com/fire-eggs/YAGP/wiki/prep)
 
+[Home](https://github.com/fire-eggs/YAGP/wiki/home)
+
